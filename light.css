@@ -1,0 +1,378 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #4a9eff;
+  --primary-dark: #2a7fee;
+  --text-dark: #e0e0e0;
+  --text-light: #a0a0a0;
+  --bg-light: #2a2a2a;
+  --bg-white: #1a1a1a;
+  --border-color: #404040;
+  --accent: #ff6b6b;
+  --bg-dark: #0f0f0f;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--text-dark);
+  background-color: var(--bg-dark);
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 280px;
+  height: 100vh;
+  background: linear-gradient(135deg, #1a3a52 0%, #0d1f2d 100%);
+  color: white;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  box-shadow: 2px 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.header-section h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.title {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0.9;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+.content {
+  margin-left: 280px;
+  flex: 1;
+  padding: 60px 50px;
+  max-width: 1000px;
+  background-color: var(--bg-white);
+}
+
+/* Navigation */
+.contact-nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+  padding-bottom: 30px;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.contact-link {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+.contact-link:hover {
+  color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.separator {
+  color: var(--border-color);
+  font-size: 14px;
+}
+
+/* Sections */
+section {
+  margin-bottom: 60px;
+}
+
+section h2 {
+  font-size: 28px;
+  color: var(--primary);
+  margin-bottom: 30px;
+  font-weight: 700;
+  padding-bottom: 15px;
+  border-bottom: 3px solid var(--primary);
+  display: inline-block;
+}
+
+/* Jobs */
+.job {
+  margin-bottom: 50px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.job:last-child {
+  border-bottom: none;
+}
+
+.job:hover {
+  transform: translateX(5px);
+}
+
+.job-header {
+  margin-bottom: 20px;
+}
+
+.job-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 5px;
+}
+
+.company-period {
+  font-size: 14px;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.achievements {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.achievements li {
+  margin-bottom: 15px;
+  padding-left: 25px;
+  position: relative;
+  color: var(--text-dark);
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.achievements li:before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Sample Links */
+.samples-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 15px 0 25px 0;
+}
+
+.sample {
+  display: inline-block;
+  background-color: var(--bg-light);
+  color: var(--primary);
+  padding: 8px 15px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 1px solid var(--border-color);
+}
+
+.sample:hover {
+  background-color: var(--primary);
+  color: var(--bg-white);
+  border-color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(74, 158, 255, 0.3);
+}
+
+/* Education */
+.education-item {
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: var(--bg-light);
+  border-radius: 8px;
+  border-left: 4px solid var(--primary);
+  transition: all 0.3s ease;
+}
+
+.education-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.degree {
+  font-weight: 600;
+  color: var(--primary);
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.school {
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+/* Hobbies */
+.hobbies-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.hobbies-list li {
+  background-color: var(--bg-light);
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-size: 15px;
+  border: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+  color: var(--text-dark);
+}
+
+.hobbies-list li:hover {
+  background-color: var(--primary);
+  color: var(--bg-white);
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+/* Personal Projects */
+.project {
+  margin-bottom: 40px;
+  padding: 25px;
+  background-color: var(--bg-light);
+  border-radius: 8px;
+  border-left: 4px solid var(--primary);
+  transition: all 0.3s ease;
+}
+
+.project:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 16px rgba(74, 158, 255, 0.15);
+}
+
+.project-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+
+.project-description {
+  color: var(--text-dark);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .content {
+    padding: 40px 35px;
+  }
+  
+  .sidebar {
+    width: 240px;
+    padding: 50px 30px;
+  }
+  
+  .content {
+    margin-left: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  
+  .sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+    padding: 40px 25px;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .header-section h1 {
+    font-size: 36px;
+  }
+  
+  .content {
+    margin-left: 0;
+    padding: 30px 20px;
+  }
+  
+  section h2 {
+    font-size: 24px;
+  }
+  
+  .contact-nav {
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .samples-links {
+    flex-direction: column;
+  }
+  
+  .sample {
+    display: block;
+    text-align: center;
+  }
+  
+  .job:hover {
+    transform: none;
+  }
+  
+  .education-item:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-section h1 {
+    font-size: 28px;
+  }
+  
+  .content {
+    padding: 20px 15px;
+  }
+  
+  section h2 {
+    font-size: 20px;
+  }
+  
+  .contact-nav {
+    font-size: 13px;
+    gap: 8px;
+  }
+  
+  .contact-link {
+    font-size: 13px;
+  }
+  
+  .job-title {
+    font-size: 16px;
+  }
+  
+  .achievements li {
+    font-size: 14px;
+  }
+}
+
