@@ -200,6 +200,10 @@ section h2 {
 }
 
 /* Education */
+.activity-list {
+  margin-top: 30px;
+}
+
 .education-item {
   margin-bottom: 30px;
   padding: 20px;
