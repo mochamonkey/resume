@@ -2,7 +2,7 @@
 const courseraActivity = [
   {
     name: "Maximize Productivity with AI Tools",
-    date: "2026-12-03",
+    date: "2026-12-02",
     url: "https://coursera.org/share/fe1483e958b2fef0c9bf295f26cc5f32"
   },
   {
