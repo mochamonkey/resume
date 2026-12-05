@@ -1,8 +1,13 @@
 // Add completed courses and certificates here. See README.md for an example.
 const courseraActivity = [
+ {
+    name: "Use AI Responsibly",
+    date: "2026-12-04",
+    url: "https://coursera.org/share/e9edd40ca9dd518c266bfdd4cc2f7eb6"
+  },
   {
     name: "Discover the Art of Prompting",
-    date: "2026-12-04",
+    date: "2026-12-03",
     url: "https://coursera.org/share/065f22b3802c184a6399d660e2f7150f"
   },
   {
