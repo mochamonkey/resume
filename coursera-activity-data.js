@@ -6,7 +6,7 @@ const courseraActivity = [
     url: "https://coursera.org/share/15c5dede2146baf6e2156defff11a3c8"
   },
    {
-    name: "AI for Writing and Communicationg",
+    name: "AI for Writing and Communication",
     date: "2026-12-14",
     url: "https://coursera.org/share/9b79270e6f9434d3f0c19a9509a8fdc2"
   },
