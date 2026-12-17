@@ -1,5 +1,11 @@
 // Add completed courses and certificates here. See README.md for an example.
 const courseraActivity = [
+   
+   {
+    name: "AI for Data Analysis",
+    date: "2026-12-16",
+    url: "https://coursera.org/share/f1d6f1a150a5234b7ce65cc9b91aecb5"
+  },
    {
     name: "AI for Content Creation",
     date: "2026-12-15",
