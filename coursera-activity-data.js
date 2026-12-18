@@ -2,6 +2,11 @@
 const courseraActivity = [
    
    {
+    name: "AI for App Building",
+    date: "2026-12-17",
+    url: "https://coursera.org/share/0273646fda0303037b8732e84f2d3691"
+  },
+   {
     name: "AI for Data Analysis",
     date: "2026-12-16",
     url: "https://coursera.org/share/f1d6f1a150a5234b7ce65cc9b91aecb5"
