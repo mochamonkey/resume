@@ -10,6 +10,4 @@ const courseraActivity = [
     date: "2026-12-07",
     url: "https://coursera.org/share/35cc181804f279296bf45d659646aa4d"
   },
-
-
 ];
