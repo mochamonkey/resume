@@ -17,4 +17,4 @@ const courseraActivity = [
 
 Use the completion date in `YYYY-MM-DD` format and the full link to the course
 or certificate record. Separate multiple entries with commas, then commit the
-file. Entries are public and appear on the Coursera Activity page.
+file. Entries are public and appear on the Continuing Education page.
