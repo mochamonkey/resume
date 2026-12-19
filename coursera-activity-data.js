@@ -3,7 +3,7 @@ const courseraActivity = [
   {
     name: "Google AI Specialization Certificate",
     date: "2026-12-18",
-    url: "https://coursera.org/share/81935fb7b3e729098aa011f8071629bc"
+    url: "https://coursera.org/share/0557447f254af032d700635ac8703be2"
   },
   {
     name: "Stay Ahead of the AI Curve",
